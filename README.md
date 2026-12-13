@@ -2,12 +2,17 @@
 
 I came to software from data science and analytics, and now I build AI engineering projects: small local models, agent loops, and the evals that show whether they work.
 
-**Projects**
+**Start here: what each project found**
 
-- **[Elms](https://github.com/amaisel/elmsley)**: a privacy-first assistant for email, calendar and web that runs a local LLM on Apple Silicon. Its 26-case eval suite, prompt injection included, chose the default model from six local configurations.
-- **[N4L](https://github.com/amaisel/elogim)**: an NFL forecasting game with 538-style Brier scoring and a reimplemented Elo model, tested against FiveThirtyEight's published probabilities and covered by about 430 tests on SQLite and PostgreSQL.
-- **[ESPN Fantasy Baseball MCP](https://github.com/amaisel/espn-fantasy-baseball-mcp)**: an MCP server that lets Claude and other LLMs read an ESPN fantasy baseball league, with weekly category totals built from MLB Stats API game logs.
-- **[The American Revolution](https://github.com/amaisel/amreviz)** ([live site](https://am-re-viz.vercel.app)): a map-led interactive history of 47 events, each linked to a public source, tested against WCAG 2.2 AA.
-- **[Mappiness](https://github.com/amaisel/mappiness)**: ranks all 177 NYC ZIP codes on eight open-data factors and re-ranks the map as you change how much each one matters.
+- **[Elms](https://github.com/amaisel/elmsley/blob/main/RESULTS.md)**: can a 4B model on a 16 GB Mac handle email, calendar and to-dos safely? It passed 22 of 26 behavioral cases (84.6%), against 88 to 92% for GPT-6.1 Terra in the cloud, and calendar is the weak spot at 2 of 4.
+- **[N4L forecaster](https://github.com/amaisel/elogim/blob/main/forecaster/README.md)**: can an LLM beat Elo at forecasting NFL games? Given Elo's odds, gpt-oss-120b scored 795 points to Elo's 676 over 192 games. That is not statistically significant: it would take about 390 games to tell.
+- **[Six-city study](https://github.com/amaisel/mappiness/blob/main/studies/six-cities/README.md)**: can open map data find "the Williamsburg of Tokyo"? A shortlist of three holds up (the winner stayed in the top three in 90% of 720 searches), but a single twin does not (it kept first place in 44%).
+- **[Claim checker](https://github.com/amaisel/amreviz/blob/main/tools/claim-check/README.md)**: checks 325 claims on my [American Revolution site](https://am-re-viz.vercel.app) against their cited pages. It found 3 errors on the site and 2 dead citations, now fixed.
+
+**Also**
+
+- **[N4L](https://github.com/amaisel/elogim)**: the NFL forecasting game itself, with 538-style Brier scoring and about 430 tests.
+- **[Mappiness](https://github.com/amaisel/mappiness)**: ranks all 177 NYC ZIP codes on eight open-data factors, re-ranked as you change what matters.
+- **[ESPN Fantasy Baseball MCP](https://github.com/amaisel/espn-fantasy-baseball-mcp)**: lets Claude and other LLMs read an ESPN fantasy baseball league.
 
 **What I work on:** tool-using agents that ask before they act, evaluation harnesses that grade what a model actually did, and data products that show their sources. Mostly Python, with JavaScript for the front end.
