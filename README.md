@@ -11,7 +11,7 @@ I came to software from data science and analytics, and now I build AI engineeri
 
 **Also**
 
-- **[N4L](https://github.com/amaisel/elogim)**: the NFL forecasting game itself, with 538-style Brier scoring and about 430 tests.
+- **[N4L](https://github.com/amaisel/elogim)**: the NFL forecasting game itself, with 538-style Brier scoring and about 510 tests.
 - **[Mappiness](https://github.com/amaisel/mappiness)**: ranks all 177 NYC ZIP codes on eight open-data factors as you set what matters, and finds any ZIP's closest twin in another borough.
 - **[ESPN Fantasy Baseball MCP](https://github.com/amaisel/espn-fantasy-baseball-mcp)**: lets Claude and other LLMs read an ESPN fantasy baseball league.
 
