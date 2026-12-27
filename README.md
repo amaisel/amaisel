@@ -1,6 +1,6 @@
 ### Hi, I'm Alex
 
-At LinkedIn, I build and operate internal AI applications for sales and finance teams, including tools scoped with the people who use them. My background is in statistics and financial econometrics.
+At LinkedIn, I've built and operated internal AI applications for sales and finance teams, including tools scoped with the people who use them. My background is in statistics and financial econometrics.
 
 My public projects focus on agent reliability, model evaluation, and building software for real users.
 
