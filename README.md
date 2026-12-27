@@ -8,9 +8,9 @@ My public projects focus on agent reliability, model evaluation, and building so
 
 **Start here**
 
-- **[Elms](https://github.com/amaisel/elmsley)**: a local AI assistant with tool approval controls for email, calendar and web tasks. Its 4B default model passed behavioral checks on 18 of 22 held-out cases. Two AI reviewers judged about 70% of answers correct or correct with minor errors in a separate 192-run development experiment. [Results and limitations](https://github.com/amaisel/elmsley/blob/main/RESULTS.md).
-- **[City Data Agent](https://github.com/amaisel/city-data-agent)**: a natural language SQL agent over five NYC datasets. Analyzed 5,384 responses across four models to compare accuracy, cost and database exploration. [Findings and failure analysis](https://github.com/amaisel/city-data-agent/blob/main/WRITEUP.md).
-- **[N4L](https://github.com/amaisel/elogim)**: a live, invite-only NFL forecasting game with automated ESPN synchronization, scoring, a scheduling watchdog and multiplayer browser tests. [Engineering decisions](https://github.com/amaisel/elogim#how-its-built).
+- **[Elms](https://github.com/amaisel/elmsley)**: a local AI assistant with tool approval controls for email, calendar and web tasks. Its 4B default model passed behavioral checks on 18 of 22 held-out cases (two written alongside the calendar fix). Two AI reviewers judged about 70% of answers correct or correct with minor errors in a separate 192-run development experiment. [Results and limitations](https://github.com/amaisel/elmsley/blob/main/RESULTS.md).
+- **[City Data Agent](https://github.com/amaisel/city-data-agent)**: a natural language SQL agent over five NYC datasets. Analyzed 5,384 responses across four models to compare SQL benchmark scores, cost and database exploration. [Findings and failure analysis](https://github.com/amaisel/city-data-agent/blob/main/WRITEUP.md).
+- **[N4L](https://github.com/amaisel/elogim)**: a live, invite-only NFL forecasting game with automated ESPN synchronization, scoring, a scheduling watchdog and multiplayer browser tests. [Engineering decisions](https://github.com/amaisel/elogim#engineering-decisions).
 
 **Causal studies**
 
