@@ -1,14 +1,16 @@
 ### Hi, I'm Alex
 
-I came to software from data science and analytics. Now I build AI engineering projects (small local models, agent loops, and the evals that show whether they work) and study cause and effect in public data.
+At LinkedIn, I build and operate internal AI applications for sales and finance teams, including tools scoped with the people who use them. My background is in statistics and financial econometrics.
+
+My public projects focus on agent reliability, model evaluation, and building software for real users.
 
 **[Portfolio](https://amaisel.github.io/)**
 
 **Start here**
 
-- **[Elms](https://github.com/amaisel/elmsley/blob/main/docs/writeup.md)**: how reliably can a 4B model on a 16 GB Mac use tools for email, calendar and to-dos? It passed behavioral checks on 173 of 192 runs (90%, 95% interval 83 to 96%) across 32 tasks with six wordings each. Two Claude Opus reviewers separately judged about 70% of the answers correct or correct with minor errors. The model sometimes followed planted web instructions, and the approval gate blocked email sending. The full red-team suite hasn't been run on this model yet. [Full results](https://github.com/amaisel/elmsley/blob/main/RESULTS.md).
-- **[City data agent](https://github.com/amaisel/city-data-agent/blob/main/WRITEUP.md)**: does an AI that answers questions with SQL need to look around the database first? Not on these questions. None of four models scored significantly better exploring than writing one query. The analysis used 5,384 responses after exclusions. Passing meant matching the expected SQL results or satisfying the rules for cases that called for clarification or refusal. In single-query mode, GPT-6 Luna cost about one-eighteenth as much per passing response as GPT-6.2 Sol and scored 3 percentage points lower (95% interval 1.7 to 4.5, resampling question groups).
-- **[Mappiness](https://amaisel.github.io/mappiness/)**: a live map that ranks 177 NYC modified ZIP areas on eight open-data factors, weighted by what matters to you. [Code](https://github.com/amaisel/mappiness).
+- **[Elms](https://github.com/amaisel/elmsley)**: a local AI assistant with tool approval controls for email, calendar and web tasks. Its 4B default model passed behavioral checks on 18 of 22 held-out cases. Two AI reviewers judged about 70% of answers correct or correct with minor errors in a separate 192-run development experiment. [Results and limitations](https://github.com/amaisel/elmsley/blob/main/RESULTS.md).
+- **[City Data Agent](https://github.com/amaisel/city-data-agent)**: a natural language SQL agent over five NYC datasets. Analyzed 5,384 responses across four models to compare accuracy, cost and database exploration. [Findings and failure analysis](https://github.com/amaisel/city-data-agent/blob/main/WRITEUP.md).
+- **[N4L](https://github.com/amaisel/elogim)**: a live, invite-only NFL forecasting game with automated ESPN synchronization, scoring, a scheduling watchdog and multiplayer browser tests. [Engineering decisions](https://github.com/amaisel/elogim#how-its-built).
 
 **Causal studies**
 
@@ -22,8 +24,8 @@ I came to software from data science and analytics. Now I build AI engineering p
 
 **More projects**
 
+- **[Mappiness](https://amaisel.github.io/mappiness/)**: a live map that ranks 177 NYC modified ZIP areas on eight open-data factors, weighted by what matters to you. [Code](https://github.com/amaisel/mappiness).
 - **[Six-city study](https://amaisel.github.io/mappiness/six-cities/)**: which part of Tokyo is most like Williamsburg? Nakano ranked first among 24 sampled Tokyo locations using open map data. But first place often flips when the method changes, so the study recommends a shortlist of three. [Method and results](https://github.com/amaisel/mappiness/blob/main/studies/six-cities/README.md).
-- **[N4L](https://github.com/amaisel/elogim)**: an invite-only NFL forecasting game for friends and family, with FiveThirtyEight-style scoring.
 - **[ESPN Fantasy Baseball MCP](https://github.com/amaisel/espn-fantasy-baseball-mcp)**: lets Claude and other LLMs read an ESPN fantasy baseball league.
 
-**What I work on:** tool-using agents that ask before they act, evals that grade what a model actually did, and data studies that say how far to trust them. Mostly Python, with JavaScript for the front end.
+**How I work:** I use AI coding agents, independent review passes, automated tests and reproducible experiments. I publish limitations alongside the results. Mostly Python, with JavaScript for the front end.
